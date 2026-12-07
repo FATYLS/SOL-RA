@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "file": "hero.jpg",
+    "ratio": "16/9",
+    "alt": "Campagne SOLÉRA : une femme aux cheveux plaqués porte de grandes boucles d'oreilles fleurs en émail rose et jaune, devant un fond rouge tomate.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232306_25b4875e-993a-4f4d-b828-3f85d656f0f6.png"
+  },
+  "story-portrait": {
+    "file": "story-portrait.jpg",
+    "ratio": "3/4",
+    "alt": "Portrait de profil : une grande boucle d'oreille sculpturale en émail bleu électrique et or, sur fond rose bonbon.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232307_71d985cb-18d6-4074-93a4-2e2c0b44a2e8.png"
+  },
+  "story-hands": {
+    "file": "story-hands.jpg",
+    "ratio": "3/4",
+    "alt": "Deux mains aux ongles rouges portent des bagues dorées organiques serties de pierres colorées, sur fond jaune.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232306_f5fe49b7-404b-4e07-a5d0-e80c35e3e163.png"
+  },
+  "campaign": {
+    "file": "campaign.jpg",
+    "ratio": "16/9",
+    "alt": "Trois femmes en tenues rouge, rose et jaune rient ensemble, couvertes de bijoux colorés, devant un fond bleu électrique.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232306_52eb4405-aa9a-4bd3-b04a-52e1af435c3f.png"
+  },
+  "col-earrings": {
+    "file": "col-earrings.jpg",
+    "ratio": "4/5",
+    "alt": "Boucles d'oreilles fleurs en émail rose et rouge sur fond jaune.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232402_314bf678-3229-4414-a194-dc1387babfe7.png"
+  },
+  "col-color": {
+    "file": "col-color.jpg",
+    "ratio": "4/5",
+    "alt": "Colliers émaillés multicolores disposés en composition graphique sur fond crème.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232402_022daefc-281d-426e-87a8-c89f936c0a17.png"
+  },
+  "col-rings": {
+    "file": "col-rings.jpg",
+    "ratio": "4/5",
+    "alt": "Trois bagues dorées sculpturales serties de cabochons colorés, posées sur des socles roses, fond bleu électrique.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232401_8abd9760-ff75-4f20-b28a-117a961c4f66.png"
+  },
+  "col-objects": {
+    "file": "col-objects.jpg",
+    "ratio": "4/5",
+    "alt": "Boîte à bijoux en forme de fleur et étui de rouge à lèvres doré sertis de pierres, ruban rose, fond rouge.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232402_5f44f497-3a71-49ca-8a6a-c882014d617d.png"
+  },
+  "bs-earrings": {
+    "file": "bs-earrings.jpg",
+    "ratio": "1/1",
+    "alt": "Bloom Earrings : boucle d'oreille fleur en émail rose et or.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232448_53ce8a2d-8510-4960-9c82-cfcb6ce4a98d.png"
+  },
+  "bs-necklace": {
+    "file": "bs-necklace.jpg",
+    "ratio": "1/1",
+    "alt": "Candy Chain : collier à gros maillons émaillés rouge, jaune, bleu et rose.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232447_e59f4af1-a4b3-4c2f-b593-f9b8b2246b20.png"
+  },
+  "bs-ring": {
+    "file": "bs-ring.jpg",
+    "ratio": "1/1",
+    "alt": "Pebble Ring : bague dorée organique avec un grand cabochon ovale bleu électrique.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232446_e37a959e-99ea-42cb-887e-60e7d08f6eed.png"
+  },
+  "bs-bracelet": {
+    "file": "bs-bracelet.jpg",
+    "ratio": "1/1",
+    "alt": "Sunburst Cuff : jonc doré serti de pierres colorées en éventail.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232447_8979899e-7291-4cbe-92e1-e4d12a19864f.png"
+  },
+  "girl-1": {
+    "file": "girl-1.jpg",
+    "ratio": "3/4",
+    "alt": "Une jeune femme aux cheveux bouclés rit en terrasse, avec des boucles d'oreilles colorées.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232517_bbfafb99-fd82-4ff4-8dab-3c67914553f7.png"
+  },
+  "girl-2": {
+    "file": "girl-2.jpg",
+    "ratio": "3/4",
+    "alt": "Photo miroir d'une femme en robe jaune qui porte un collier à maillons colorés.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232517_c4fc8550-ee2d-4338-ae8d-b2364c2d597d.png"
+  },
+  "girl-3": {
+    "file": "girl-3.jpg",
+    "ratio": "3/4",
+    "alt": "Une main tient un café glacé, avec des bagues colorées et un jonc doré.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232517_549ef468-514d-4a60-9619-8949af219f63.png"
+  },
+  "girl-4": {
+    "file": "girl-4.jpg",
+    "ratio": "3/4",
+    "alt": "Deux amies rient sur un toit au coucher du soleil, avec de grandes boucles d'oreilles.",
+    "remote": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0o11cAyYbE7kpyXrHIWDTlL22/hf_20261201_232517_bda80e5f-5f3f-4bc6-9f1c-95860e8c63cc.png"
+  }
+}

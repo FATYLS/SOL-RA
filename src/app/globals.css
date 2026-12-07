@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+/*
+ * SOLÉRA : une base crème, puis des couleurs franches qui alternent d'une section à l'autre.
+ * Chaque section déclare son thème (data-theme). Avec JavaScript, c'est le <body> entier qui
+ * glisse d'une couleur à l'autre au scroll ; sans JavaScript, chaque section garde simplement sa couleur.
+ */
+@theme {
+  --color-tomato: #f04438;
+  --color-bubblegum: #f5a0c2;
+  --color-sunshine: #f4c842;
+  --color-electric: #253dcc;
+  --color-cream: #f8f0df;
+  --color-ink: #1a1412;
+  --font-serif: "Bodoni Moda Variable", "Didot", Georgia, serif;
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  --font-poster: "Anton", "Impact", sans-serif;
+}
+
+@utility gutter {
+  padding-inline: max(4.5vw, 18px);
+}
+
+@layer base {
+  * {
+    min-width: 0;
+  }
+  html {
+    scroll-padding-top: 80px;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+  body {
+    @apply font-sans antialiased;
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+/* Couleur propre à chaque section (sans JavaScript). */
+[data-theme="hero"] {
+  background: var(--color-tomato);
+  color: var(--color-cream);
+}
+[data-theme="tomato"] {
+  background: var(--color-tomato);
+  color: var(--color-ink);
+}
+[data-theme="cream"] {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+[data-theme="bubblegum"] {
+  background: var(--color-bubblegum);
+  color: var(--color-ink);
+}
+[data-theme="electric"] {
+  background: var(--color-electric);
+  color: var(--color-cream);
+}
+[data-theme="sunshine"] {
+  background: var(--color-sunshine);
+  color: var(--color-ink);
+}
+/* Avec JavaScript : les sections deviennent transparentes, le body porte la couleur. */
+html.js [data-theme] {
+  background: transparent;
+  color: inherit;
+}
+
+@layer components {
+  .serif {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+  }
+  .poster {
+    font-family: var(--font-poster);
+    font-weight: 400;
+    line-height: 0.86;
+    letter-spacing: 0.005em;
+    text-transform: uppercase;
+  }
+  .outline-text {
+    color: transparent;
+    -webkit-text-stroke: 2px currentColor;
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 26px;
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: var(--color-cream);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .btn:hover {
+    transform: translateY(-2px) rotate(-1.5deg);
+  }
+  .btn-light {
+    background: var(--color-cream);
+    color: var(--color-ink);
+  }
+  .line-mask {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 0.04em;
+  }
+  .line-mask > span {
+    display: block;
+  }
+  .sticker {
+    filter: drop-shadow(0 5px 0 rgb(26 20 18 / 0.18));
+  }
+  .spin {
+    animation: spin 16s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* État de départ de l'ouverture, posé avant l'hydratation (pas de flash). */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .hero-line > span {
+    transform: translateY(105%);
+  }
+  html.js .hero-fade {
+    opacity: 0;
+  }
+  html.js .hero-photo {
+    filter: grayscale(1);
+    transform: scale(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+  .btn {
+    transition: none;
+  }
+}
